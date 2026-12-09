@@ -8,3 +8,7 @@ main{
     max-width: 1000px;
     margin:auto;
 }
+
+.ize {
+    border: 1px solid black;
+}
