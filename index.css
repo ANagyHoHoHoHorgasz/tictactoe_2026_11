@@ -11,4 +11,8 @@ main{
 
 .ize {
     border: 1px solid black;
+    font-size: 150px;
+    display: flex;
+    align-items: center;
+    
 }
